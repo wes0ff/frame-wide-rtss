@@ -1,0 +1,546 @@
+[Master]
+Implementation=2
+FontFace=Adderley Bold
+FontHeight=-18
+FontWeight=700
+ZoomRatio=1
+[Settings]
+Name=Slick Overlay - Wide 3 Rows Auto Colors 80%
+RefreshPeriod=250
+LockUserSettings=1
+EmbeddedImage=SlickOverlay_Wide_3_Rows_Slate.png
+PingAddr=127.0.0.1
+[General]
+Sources=13
+Tables=0
+Layers=46
+[Source0]
+Name=GPU1 usage
+Units=%
+Format=%.0f
+Formula=
+Provider=HAL
+ID=GPU1 usage
+[Source1]
+Name=GPU1 clock
+Units=MHz
+Format=%.0f
+Formula=
+Provider=HAL
+ID=GPU1 clock
+[Source2]
+Name=GPU1 power
+Units=W
+Format=%.0f
+Formula=
+Provider=HAL
+ID=GPU1 power
+[Source3]
+Name=GPU1 temperature
+Units=°C
+Format=%.0f
+Formula=
+Provider=HAL
+ID=GPU1 temperature
+[Source4]
+Name=GPU1 memory usage
+Units=MB
+Format=%.0f
+Formula=
+Provider=HAL
+ID=GPU1 memory usage
+[Source5]
+Name=CPU usage
+Units=%
+Format=%.0f
+Formula=
+Provider=HAL
+ID=CPU usage
+[Source6]
+Name=CPU clock
+Units=MHz
+Format=%.0f
+Formula=
+Provider=HAL
+ID=CPU clock
+[Source7]
+Name=CPU power
+Units=W
+Format=%.0f
+Formula=
+Provider=HAL
+ID=CPU power
+[Source8]
+Name=CPU temperature
+Units=°C
+Format=%.0f
+Formula=
+Provider=HAL
+ID=CPU temperature
+[Source9]
+Name=RAM usage
+Units=MB
+Format=%.0f
+Formula=
+Provider=HAL
+ID=RAM usage
+[Source10]
+Name=GPU1 fan tachometer
+Units=RPM
+Format=%.0f
+Formula=
+Provider=HAL
+ID=GPU1 fan tachometer
+[Source11]
+Name=CPUBrandColor
+Units=
+Format=%.0f
+Formula=cpuvendor == 0x8086
+Provider=HAL
+ID=Stub
+[Source12]
+Name=GPUBrandColor
+Units=
+Format=%.0f
+Formula=(gpuvendor == 0x1002) + 2 * (gpuvendor == 0x8086)
+Provider=HAL
+ID=Stub
+[Layer0]
+Name=BG - Frost Base L
+Text=<I=389,78,0,0,607,122>
+PositionX=0
+PositionY=0
+ExtentX=389
+ExtentY=78
+ExtentOrigin=0
+TextColor=E0121925
+[Layer1]
+Name=BG - Frost Base R
+Text=<I=388,78,0,122,607,122>
+PositionX=389
+PositionY=0
+ExtentX=388
+ExtentY=78
+ExtentOrigin=0
+TextColor=E0121925
+[Layer2]
+Name=BG - Frost Sheen L
+Text=<I=389,78,0,244,607,122>
+PositionX=0
+PositionY=0
+ExtentX=389
+ExtentY=78
+ExtentOrigin=0
+TextColor=CEB0C7E0
+[Layer3]
+Name=BG - Frost Sheen R
+Text=<I=388,78,0,366,607,122>
+PositionX=389
+PositionY=0
+ExtentX=388
+ExtentY=78
+ExtentOrigin=0
+TextColor=CEB0C7E0
+[Layer4]
+Name=BG - Divider 1
+Text=<I=1,55,0,732,1,86>
+PositionX=127
+PositionY=11
+ExtentX=1
+ExtentY=55
+ExtentOrigin=0
+TextColor=34AFC2D9
+[Layer5]
+Name=BG - Divider 2
+Text=<I=1,55,0,732,1,86>
+PositionX=208
+PositionY=11
+ExtentX=1
+ExtentY=55
+ExtentOrigin=0
+TextColor=34AFC2D9
+[Layer6]
+Name=BG - Divider 3
+Text=<I=1,55,0,732,1,86>
+PositionX=408
+PositionY=11
+ExtentX=1
+ExtentY=55
+ExtentOrigin=0
+TextColor=34AFC2D9
+[Layer7]
+Name=BG - Divider 4
+Text=<I=1,55,0,732,1,86>
+PositionX=607
+PositionY=11
+ExtentX=1
+ExtentY=55
+ExtentOrigin=0
+TextColor=34AFC2D9
+[Layer8]
+Name=Header - FPS
+Text=FPS
+PositionX=11
+PositionY=11
+ExtentX=109
+ExtentY=17
+ExtentOrigin=4
+Size=70
+TextColor=FFB7C7DA
+[Layer9]
+Name=FPS - Current
+Text=<FR>
+PositionX=11
+PositionY=28
+ExtentX=109
+ExtentY=42
+ExtentOrigin=4
+Size=200
+TextColor=FFF1F5FB
+[Layer10]
+Name=FPS - AVG - Label
+Text=AVG
+PositionX=134
+PositionY=11
+ExtentX=39
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFB7C7DA
+[Layer11]
+Name=FPS - AVG - Value
+Text=<FRAVG>
+PositionX=162
+PositionY=11
+ExtentX=39
+ExtentY=17
+ExtentOrigin=5
+Size=70
+TextColor=FFF1F5FB
+[Layer12]
+Name=FPS - 1% Low - Label
+Text=1%
+PositionX=134
+PositionY=31
+ExtentX=39
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFB7C7DA
+[Layer13]
+Name=FPS - 1% Low - Value
+Text=%Framerate 1% Low%
+PositionX=162
+PositionY=31
+ExtentX=39
+ExtentY=17
+ExtentOrigin=5
+Size=70
+TextColor=FFF1F5FB
+[Layer14]
+Name=FPS - 0.1% Low - Label
+Text=0.1%
+PositionX=134
+PositionY=51
+ExtentX=39
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFB7C7DA
+[Layer15]
+Name=FPS - 0.1% Low - Value
+Text=%Framerate 0.1% Low%
+PositionX=162
+PositionY=51
+ExtentX=39
+ExtentY=17
+ExtentOrigin=5
+Size=70
+TextColor=FFF1F5FB
+[Layer16]
+Name=GPU - Icon - Name
+Text=<I=15,16,8,732,24,24>
+PositionX=215
+PositionY=10
+ExtentX=15
+ExtentY=16
+ExtentOrigin=0
+TextColor=A3E66D,,1,F27C7C,1,2,70B7FF,2,(GPUBrandColor,0)
+[Layer17]
+Name=GPU - Value - Name
+Text=%GPU%
+PositionX=235
+PositionY=11
+ExtentX=79
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=A3E66D,,1,F27C7C,1,2,70B7FF,2,(GPUBrandColor,0)
+[Layer18]
+Name=GPU - Icon - Usage
+Text=<I=15,15,32,732,24,24>
+PositionX=316
+PositionY=12
+ExtentX=15
+ExtentY=15
+ExtentOrigin=0
+TextColor=A3E66D,,1,F27C7C,1,2,70B7FF,2,(GPUBrandColor,0)
+[Layer19]
+Name=GPU - Value - Usage
+Text=%GPU1 usage% %
+PositionX=336
+PositionY=11
+ExtentX=78
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer20]
+Name=GPU - Icon - Clock
+Text=<I=15,16,56,732,24,24>
+PositionX=215
+PositionY=30
+ExtentX=15
+ExtentY=16
+ExtentOrigin=0
+TextColor=A3E66D,,1,F27C7C,1,2,70B7FF,2,(GPUBrandColor,0)
+[Layer21]
+Name=GPU - Value - Clock
+Text=%GPU1 clock% MHz
+PositionX=235
+PositionY=31
+ExtentX=79
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer22]
+Name=GPU - Icon - Power
+Text=<I=15,16,176,732,24,24>
+PositionX=316
+PositionY=30
+ExtentX=15
+ExtentY=16
+ExtentOrigin=0
+TextColor=A3E66D,,1,F27C7C,1,2,70B7FF,2,(GPUBrandColor,0)
+[Layer23]
+Name=GPU - Value - Power
+Text=%GPU1 power% W
+PositionX=336
+PositionY=31
+ExtentX=78
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer24]
+Name=GPU - Icon - Temperature
+Text=<I=15,16,104,732,24,24>
+PositionX=215
+PositionY=50
+ExtentX=15
+ExtentY=16
+ExtentOrigin=0
+TextColor=A3E66D,,1,F27C7C,1,2,70B7FF,2,(GPUBrandColor,0)
+[Layer25]
+Name=GPU - Value - Temperature
+Text=%GPU1 temperature% °C  ·  %GPU1 fan tachometer% RPM
+PositionX=235
+PositionY=51
+ExtentX=79
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer26]
+Name=GPU - Icon - Memory
+Text=<I=15,16,128,732,24,24>
+PositionX=316
+PositionY=50
+ExtentX=15
+ExtentY=16
+ExtentOrigin=0
+TextColor=A3E66D,,1,F27C7C,1,2,70B7FF,2,(GPUBrandColor,0)
+[Layer27]
+Name=GPU - Value - Memory
+Text=%GPU1 memory usage% MB
+PositionX=336
+PositionY=51
+ExtentX=78
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer28]
+Name=CPU - Icon - Name
+Text=<I=16,15,152,732,24,24>
+PositionX=414
+PositionY=11
+ExtentX=16
+ExtentY=15
+ExtentOrigin=0
+TextColor=F27C7C,,1,70B7FF,1,(CPUBrandColor,0)
+[Layer29]
+Name=CPU - Value - Name
+Text=%CPUShort%
+PositionX=434
+PositionY=11
+ExtentX=80
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=F27C7C,,1,70B7FF,1,(CPUBrandColor,0)
+[Layer30]
+Name=CPU - Icon - Usage
+Text=<I=15,15,32,732,24,24>
+PositionX=516
+PositionY=12
+ExtentX=15
+ExtentY=15
+ExtentOrigin=0
+TextColor=F27C7C,,1,70B7FF,1,(CPUBrandColor,0)
+[Layer31]
+Name=CPU - Value - Usage
+Text=%CPU usage% %
+PositionX=536
+PositionY=11
+ExtentX=78
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer32]
+Name=CPU - Icon - Clock
+Text=<I=16,16,56,732,24,24>
+PositionX=414
+PositionY=30
+ExtentX=16
+ExtentY=16
+ExtentOrigin=0
+TextColor=F27C7C,,1,70B7FF,1,(CPUBrandColor,0)
+[Layer33]
+Name=CPU - Value - Clock
+Text=%CPU clock% MHz
+PositionX=434
+PositionY=31
+ExtentX=80
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer34]
+Name=CPU - Icon - Power
+Text=<I=15,16,176,732,24,24>
+PositionX=516
+PositionY=30
+ExtentX=15
+ExtentY=16
+ExtentOrigin=0
+TextColor=F27C7C,,1,70B7FF,1,(CPUBrandColor,0)
+[Layer35]
+Name=CPU - Value - Power
+Text=%CPU power% W
+PositionX=536
+PositionY=31
+ExtentX=78
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer36]
+Name=CPU - Icon - Temperature
+Text=<I=16,16,104,732,24,24>
+PositionX=414
+PositionY=50
+ExtentX=16
+ExtentY=16
+ExtentOrigin=0
+TextColor=F27C7C,,1,70B7FF,1,(CPUBrandColor,0)
+[Layer37]
+Name=CPU - Value - Temperature
+Text=%CPU temperature% °C
+PositionX=434
+PositionY=51
+ExtentX=80
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer38]
+Name=CPU - Icon - RAM
+Text=<I=15,16,128,732,24,24>
+PositionX=516
+PositionY=50
+ExtentX=15
+ExtentY=16
+ExtentOrigin=0
+TextColor=F27C7C,,1,70B7FF,1,(CPUBrandColor,0)
+[Layer39]
+Name=CPU - Value - RAM
+Text=%RAM usage% MB
+PositionX=536
+PositionY=51
+ExtentX=78
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFF1F5FB
+[Layer40]
+Name=FT - Label
+Text=<FT> ms
+PositionX=614
+PositionY=11
+ExtentX=77
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFB7C7DA
+[Layer41]
+Name=FT - API
+Text=<API>
+PositionX=689
+PositionY=11
+ExtentX=77
+ExtentY=17
+ExtentOrigin=5
+Size=70
+TextColor=FFB7C7DA
+[Layer42]
+Name=FT - Graph
+Text=<G=Frametime,151,14,1,0,40,0>
+PositionX=614
+PositionY=33
+ExtentX=152
+ExtentY=15
+ExtentOrigin=3
+Size=10
+TextColor=FFB9CDDF
+[Layer43]
+Name=Footer - Driver Label
+Text=Driver
+PositionX=614
+PositionY=51
+ExtentX=71
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFB7C7DA
+[Layer44]
+Name=Footer - Driver Icon
+Text=<I=16,16,200,732,24,24>
+PositionX=680
+PositionY=50
+ExtentX=16
+ExtentY=16
+ExtentOrigin=0
+TextColor=FFB7C7DA
+[Layer45]
+Name=Footer - Driver
+Text=Nvidia %Driver%
+PositionX=700
+PositionY=51
+ExtentX=68
+ExtentY=17
+ExtentOrigin=3
+Size=70
+TextColor=FFB7C7DA
