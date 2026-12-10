@@ -1,10 +1,10 @@
-# Slick Overlay Slate for RTSS
+# Frame Wide for RTSS
 
 A compact Wide 3 Rows preset based on [Slick Overlay for RTSS](https://github.com/HeyOkay/Slick-Overlay-for-RTSS) by HeyOkay. It packs FPS, frame time, CPU and GPU telemetry, and GPU fan RPM into a 777 × 78 layout.
 
 CPU accents are configured for red on AMD and blue on Intel. GPU accents are configured for green on NVIDIA, red on AMD, and blue on Intel.
 
-![Compact Slate overlay in Minecraft](preview.png)
+![Frame Wide overlay in Minecraft](Frame-Wide-Preview.png)
 
 ## Install
 
