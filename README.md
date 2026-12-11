@@ -6,6 +6,17 @@ CPU accents are configured for red on AMD and blue on Intel. GPU accents are con
 
 ![Frame Wide overlay in Minecraft](Frame-Wide-Preview.png)
 
+[Download Frame Wide ZIP](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.0.0/Frame-Wide.zip)
+
+## Frame Line
+
+A single-row preset with FPS statistics, hardware readings, fan RPM, and a frametime graph. The screenshot shows the top-center layout in Minecraft.
+
+![Frame Line overlay in Minecraft](Frame-Line-Minecraft.png)
+
+[Download Frame Line ZIP](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.1.0/Frame-Line-Refined-v2.zip) · [Download centered variants](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.1.0/Frame-Line-Center-v3.zip)
+
+
 ## Install
 
 1. Download and extract the ZIP.
