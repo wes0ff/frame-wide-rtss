@@ -4,15 +4,15 @@ A compact Wide 3 Rows preset based on [Slick Overlay for RTSS](https://github.co
 
 CPU accents are configured for red on AMD and blue on Intel. GPU accents are configured for green on NVIDIA, red on AMD, and blue on Intel.
 
-![Frame Wide overlay in Minecraft](Frame-Wide-Preview.png)
+![Frame Wide overlay preview](Frame-Wide-Preview.png)
 
 [Download Frame Wide ZIP](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.0.0/Frame-Wide.zip)
 
 ## Frame Line
 
-A single-row preset with FPS statistics, hardware readings, fan RPM, and a frametime graph. The screenshot shows the top-center layout in Minecraft.
+A single-row preset with FPS statistics, hardware readings, fan RPM, and a frametime graph. The preview shows the top-center layout.
 
-![Frame Line overlay in Minecraft](Frame-Line-Minecraft.png)
+![Frame Line overlay preview](https://github.com/user-attachments/assets/b49863e3-1e2a-478a-964c-7e4301ce5984)
 
 [Download Frame Line ZIP](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.1.0/Frame-Line-Refined-v2.zip) · [Download centered variants](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.1.0/Frame-Line-Center-v3.zip)
 
@@ -20,7 +20,7 @@ A single-row preset with FPS statistics, hardware readings, fan RPM, and a frame
 
 A vertical preset with FPS and lows, a frametime graph, GPU stats, per-core CPU clocks and loads, and RAM usage.
 
-![Frame Side Detail in Minecraft before the final spacing adjustments](https://github.com/user-attachments/assets/ec7e7d8e-cd59-42e3-8d2d-6f760b9e03af)
+![Frame Side Detail overlay preview](https://github.com/user-attachments/assets/8aa2be4b-51ca-4dea-b817-3c0afa2b8ba6)
 
 [Download Frame Side v2 ZIP](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.2.0/Frame-Side-Detail-v2.zip) · [Setup and CPU compatibility](https://github.com/wes0ff/frame-wide-rtss/releases/tag/v1.2.0)
 
