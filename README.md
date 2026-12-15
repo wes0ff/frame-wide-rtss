@@ -8,13 +8,25 @@ CPU accents are configured for red on AMD and blue on Intel. GPU accents are con
 
 [Download Frame Wide ZIP](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.0.0/Frame-Wide.zip)
 
-## Frame Line
+## Frame Line v1.4.0
 
-A single-row preset with FPS statistics, hardware readings, fan RPM, and a frametime graph. The preview shows the top-center layout.
+Choose a single-row overlay centered at the top or bottom of the screen. Both versions show FPS, average FPS, 1% and 0.1% lows, GPU and CPU readings, VRAM, RAM, fan speed, and an autoscaling frametime graph.
 
-![Frame Line overlay preview](https://github.com/user-attachments/assets/b49863e3-1e2a-478a-964c-7e4301ce5984)
+### Minimal · 1599 × 33 px
 
-[Download Frame Line ZIP](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.1.0/Frame-Line-Refined-v2.zip) · [Download centered variants](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.1.0/Frame-Line-Center-v3.zip)
+![Frame Line without icons](Frame-Line-Preview.png)
+
+**[Download Minimal (v15)](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.4.0/Frame-Line-v15.zip)** · Install `FrameLineNine-Medium.ttf`.
+
+### Icons · 1779 × 33 px
+
+![Frame Line with icons](Frame-Line-Icons-Preview.png)
+
+**[Download Icons (v16)](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.4.0/Frame-Line-v16.zip)** · Install `FrameLineSixteen-Medium.ttf` to display the icons.
+
+Extract each ZIP into its own folder. Install the matching font, restart RTSS, then choose **Layouts → Load** in OverlayEditor and select the Top or Bottom OVL. Both fonts can be installed together. RTSS draws the rounded panel and dividers directly. No PNG is required.
+
+Both fonts are adapted from [SONKO Medium by Dazor](https://www.fonts.uprock.ru/fonts/sonko) with a standard 7 and a degree sign. [Release notes](https://github.com/wes0ff/frame-wide-rtss/releases/tag/v1.4.0)
 
 ## Frame Side Detail v2
 
@@ -26,7 +38,7 @@ A vertical preset with FPS and lows, a frametime graph, GPU stats, per-core CPU 
 
 The ZIP includes six ready-made CPU layouts. Pick your core and thread count and open the OVL directly. For hybrid CPUs and other thread layouts, the optional CMD launcher runs the included PowerShell generator, reads CPU topology from Windows, and builds the OVL files locally.
 
-## Install
+## Install Frame Wide
 
 1. Download and extract the ZIP.
 2. Install Adderley Bold from the included TTF.
