@@ -28,15 +28,17 @@ Extract each ZIP into its own folder. Install the matching font, restart RTSS, t
 
 Both fonts are adapted from [SONKO Medium by Dazor](https://www.fonts.uprock.ru/fonts/sonko) with a standard 7 and a degree sign. [Release notes](https://github.com/wes0ff/frame-wide-rtss/releases/tag/v1.4.0)
 
-## Frame Side Detail v2
+## Frame Side v6
 
-A vertical preset with FPS and lows, a frametime graph, GPU stats, per-core CPU clocks and loads, and RAM usage.
+**Focus** keeps FPS, frametime, hardware load, temperatures, and memory in a compact panel. **Detail** adds clocks, power, fan speed, and per-core readings.
 
-![Frame Side Detail overlay preview](https://github.com/user-attachments/assets/8aa2be4b-51ca-4dea-b817-3c0afa2b8ba6)
+| Focus | Detail (8 cores) |
+| --- | --- |
+| ![Frame Side Focus preview](Frame-Side-Focus-Preview.png) | ![Frame Side Detail preview](Frame-Side-Detail-Preview.png) |
 
-[Download Frame Side v2 ZIP](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.2.0/Frame-Side-Detail-v2.zip) · [Setup and CPU compatibility](https://github.com/wes0ff/frame-wide-rtss/releases/tag/v1.2.0)
+**[Download Frame Side v6](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.5.0/Frame-Side-Detail-v6.zip)** · [Release notes and setup](https://github.com/wes0ff/frame-wide-rtss/releases/tag/v1.5.0)
 
-The ZIP includes six ready-made CPU layouts. Pick your core and thread count and open the OVL directly. For hybrid CPUs and other thread layouts, the optional CMD launcher runs the included PowerShell generator, reads CPU topology from Windows, and builds the OVL files locally.
+The ZIP includes 34 OVL files with fixed and movable layouts. For Detail, select a preset by core and thread count, or run `Build-for-this-PC.cmd` to generate both layouts for your CPU, including hybrid P/E configurations.
 
 ## Install Frame Wide
 
