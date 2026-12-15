@@ -1,12 +1,20 @@
 # Frame Wide for RTSS
 
-A compact Wide 3 Rows preset based on [Slick Overlay for RTSS](https://github.com/HeyOkay/Slick-Overlay-for-RTSS) by HeyOkay. It packs FPS, frame time, CPU and GPU telemetry, and GPU fan RPM into a 777 × 78 layout.
+## Frame Wide v9
 
-CPU accents are configured for red on AMD and blue on Intel. GPU accents are configured for green on NVIDIA, red on AMD, and blue on Intel.
+Frame Wide is a 1296 × 90 px overlay with three rows. It shows FPS and lows, GPU and CPU telemetry, VRAM and RAM, GPU fan speed, and an autoscaling frametime chart with the graphics API and driver version.
 
-![Frame Wide overlay preview](Frame-Wide-Preview.png)
+### Icons
 
-[Download Frame Wide ZIP](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.0.0/Frame-Wide.zip)
+![Frame Wide v9 with icons](Frame-Wide-v9-Icons.png)
+
+### Minimal
+
+![Frame Wide v9 without icons](Frame-Wide-v9-Minimal.png)
+
+**[Download Frame Wide v9](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.6.0/Frame-Wide-v9.zip)** · [Release notes](https://github.com/wes0ff/frame-wide-rtss/releases/tag/v1.6.0)
+
+The ZIP includes both styles in Top, Bottom, and Movable layouts. Both styles use the same font. RTSS draws the overlay directly.
 
 ## Frame Line v1.4.0
 
@@ -43,10 +51,11 @@ The ZIP includes 34 OVL files with fixed and movable layouts. For Detail, select
 ## Install Frame Wide
 
 1. Download and extract the ZIP.
-2. Install Adderley Bold from the included TTF.
-3. Keep the OVL and PNG in the same folder. In RTSS OverlayEditor, choose **Layouts → Load** and select the OVL.
+2. Install `FrameWideNine-Medium.ttf` and restart RTSS.
+3. In RTSS OverlayEditor, choose **Layouts → Load** and select an OVL file.
 4. To collect FPS statistics automatically, enable **Benchmark mode** and set **Percentile buffer** to **Ring** in RTSS.
 
 ## Credits and licenses
 
 Original layout and artwork by HeyOkay, distributed under the included MIT license. Adderley Bold is included unmodified under the SIL Open Font License.
+
