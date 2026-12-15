@@ -14,7 +14,7 @@ Frame Wide is a 1296 × 90 px overlay with three rows. It shows FPS and lows, GP
 
 **[Download Frame Wide v9](https://github.com/wes0ff/frame-wide-rtss/releases/download/v1.6.0/Frame-Wide-v9.zip)** · [Release notes](https://github.com/wes0ff/frame-wide-rtss/releases/tag/v1.6.0)
 
-The ZIP includes both styles in Top, Bottom, and Movable layouts. Both styles use the same font. RTSS draws the overlay directly.
+The ZIP includes both styles in Top, Bottom, and Movable layouts. Install `FrameWideNine-Medium.ttf`, restart RTSS, then select an OVL in OverlayEditor under **Layouts → Load**. Both styles use this font.
 
 ## Frame Line v1.4.0
 
@@ -48,14 +48,6 @@ Both fonts are adapted from [SONKO Medium by Dazor](https://www.fonts.uprock.ru/
 
 The ZIP includes 34 OVL files with fixed and movable layouts. For Detail, select a preset by core and thread count, or run `Build-for-this-PC.cmd` to generate both layouts for your CPU, including hybrid P/E configurations.
 
-## Install Frame Wide
-
-1. Download and extract the ZIP.
-2. Install `FrameWideNine-Medium.ttf` and restart RTSS.
-3. In RTSS OverlayEditor, choose **Layouts → Load** and select an OVL file.
-4. To collect FPS statistics automatically, enable **Benchmark mode** and set **Percentile buffer** to **Ring** in RTSS.
-
 ## Credits and licenses
 
-Original layout and artwork by HeyOkay, distributed under the included MIT license. Adderley Bold is included unmodified under the SIL Open Font License.
-
+Frame Wide is based on [Slick Overlay by HeyOkay](https://github.com/HeyOkay/Slick-Overlay-for-RTSS) under the MIT license. The current font is adapted from [SONKO Medium by Dazor](https://www.fonts.uprock.ru/fonts/sonko). The original Frame Wide release used Adderley Bold under the SIL Open Font License.
